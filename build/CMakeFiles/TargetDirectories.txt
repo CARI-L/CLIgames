@@ -1,3 +1,0 @@
-C:/Users/Criss/OneDrive/Documents/GitHub/CLIgames/build/CMakeFiles/cligames.dir
-C:/Users/Criss/OneDrive/Documents/GitHub/CLIgames/build/CMakeFiles/edit_cache.dir
-C:/Users/Criss/OneDrive/Documents/GitHub/CLIgames/build/CMakeFiles/rebuild_cache.dir
