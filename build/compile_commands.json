@@ -1,0 +1,20 @@
+[
+{
+  "directory": "C:/Users/Criss/OneDrive/Documents/GitHub/CLIgames/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -IC:/Users/Criss/OneDrive/Documents/GitHub/CLIgames/include -g -std=c17 -o CMakeFiles\\cligames.dir\\src\\main.c.obj -c C:\\Users\\Criss\\OneDrive\\Documents\\GitHub\\CLIgames\\src\\main.c",
+  "file": "C:/Users/Criss/OneDrive/Documents/GitHub/CLIgames/src/main.c",
+  "output": "C:/Users/Criss/OneDrive/Documents/GitHub/CLIgames/build/CMakeFiles/cligames.dir/src/main.c.obj"
+},
+{
+  "directory": "C:/Users/Criss/OneDrive/Documents/GitHub/CLIgames/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -IC:/Users/Criss/OneDrive/Documents/GitHub/CLIgames/include -g -std=c17 -o CMakeFiles\\cligames.dir\\src\\menu.c.obj -c C:\\Users\\Criss\\OneDrive\\Documents\\GitHub\\CLIgames\\src\\menu.c",
+  "file": "C:/Users/Criss/OneDrive/Documents/GitHub/CLIgames/src/menu.c",
+  "output": "C:/Users/Criss/OneDrive/Documents/GitHub/CLIgames/build/CMakeFiles/cligames.dir/src/menu.c.obj"
+},
+{
+  "directory": "C:/Users/Criss/OneDrive/Documents/GitHub/CLIgames/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -IC:/Users/Criss/OneDrive/Documents/GitHub/CLIgames/include -g -std=c17 -o CMakeFiles\\cligames.dir\\src\\terminal.c.obj -c C:\\Users\\Criss\\OneDrive\\Documents\\GitHub\\CLIgames\\src\\terminal.c",
+  "file": "C:/Users/Criss/OneDrive/Documents/GitHub/CLIgames/src/terminal.c",
+  "output": "C:/Users/Criss/OneDrive/Documents/GitHub/CLIgames/build/CMakeFiles/cligames.dir/src/terminal.c.obj"
+}
+]

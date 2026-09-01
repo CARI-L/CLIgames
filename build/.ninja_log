@@ -1,0 +1,24 @@
+# ninja log v7
+25	156	8099926068003085	CMakeFiles/cligames.dir/src/terminal.c.obj	b68f9d4d8bbdada6
+16	170	8099926067916727	CMakeFiles/cligames.dir/src/menu.c.obj	286d380a094088fc
+5	198	8099926067805818	CMakeFiles/cligames.dir/src/main.c.obj	b9ae2e86d920c9dd
+199	513	8099926069752315	cligames.exe	717547e677f0ca9
+20	307	8099945996618066	CMakeFiles/cligames.dir/src/menu.c.obj	286d380a094088fc
+21	189	8099946835892285	CMakeFiles/cligames.dir/src/menu.c.obj	286d380a094088fc
+21	192	8099947235146092	CMakeFiles/cligames.dir/src/menu.c.obj	286d380a094088fc
+19	183	8099947805414301	CMakeFiles/cligames.dir/src/menu.c.obj	286d380a094088fc
+23	196	8099949713423380	CMakeFiles/cligames.dir/src/menu.c.obj	286d380a094088fc
+19	186	8099950208643403	CMakeFiles/cligames.dir/src/menu.c.obj	286d380a094088fc
+10	284	8099953311235216	CMakeFiles/cligames.dir/src/main.c.obj	b9ae2e86d920c9dd
+25	353	8099954896045255	CMakeFiles/cligames.dir/src/menu.c.obj	286d380a094088fc
+11	379	8099954895903998	CMakeFiles/cligames.dir/src/main.c.obj	b9ae2e86d920c9dd
+380	699	8099954899584263	cligames.exe	717547e677f0ca9
+9	196	8099955500344411	CMakeFiles/cligames.dir/src/main.c.obj	b9ae2e86d920c9dd
+19	199	8099955500458415	CMakeFiles/cligames.dir/src/menu.c.obj	286d380a094088fc
+199	431	8099955502247667	cligames.exe	717547e677f0ca9
+8	159	8099958708530021	CMakeFiles/cligames.dir/src/menu.c.obj	286d380a094088fc
+160	383	8099958710054364	cligames.exe	717547e677f0ca9
+10	293	8099962274701947	CMakeFiles/cligames.dir/src/main.c.obj	b9ae2e86d920c9dd
+21	226	8099963829275850	CMakeFiles/cligames.dir/src/menu.c.obj	286d380a094088fc
+11	231	8099963829165575	CMakeFiles/cligames.dir/src/main.c.obj	b9ae2e86d920c9dd
+232	491	8099963831369696	cligames.exe	717547e677f0ca9
